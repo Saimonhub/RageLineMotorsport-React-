@@ -3,3 +3,9 @@
 // expect(element).toHaveTextContent(/react/i)
 // learn more: https://github.com/testing-library/jest-dom
 import '@testing-library/jest-dom';
+// setupTests.js
+import 'jasmine-core/lib/jasmine-core/jasmine';
+import 'jasmine-core/lib/jasmine-core/jasmine-html';
+import 'jasmine-core/lib/jasmine-core/boot0';
+import 'jasmine-core/lib/jasmine-core/boot1';
+
